@@ -1,0 +1,28 @@
+flowchart LR
+    User[Clinical workflow user] --> UI[React and TypeScript workspace]
+
+    subgraph App[Node.js application]
+        API[Express REST API]
+        Auth[Authentication and database sessions]
+        Workflow[Assessment workflow services]
+        Rules[Validation and calculation engines]
+        Reports[Reporting and export services]
+        Adapters[Clinical data adapters]
+    end
+
+    UI -->|Credentialed REST requests| API
+    API --> Auth
+    API --> Workflow
+    API --> Reports
+    Workflow --> Rules
+    Workflow --> Adapters
+
+    DB[(PostgreSQL)]
+    Auth --> DB
+    Workflow --> DB
+    Rules --> DB
+    Reports --> DB
+    Adapters --> DB
+
+    Adapters -.->|Partial integration boundary| EHR[External clinical record system]
+    Workflow -.->|Stub by default| Gateway[External submission gateway]

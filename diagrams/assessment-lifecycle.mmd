@@ -1,0 +1,15 @@
+flowchart TD
+    Open[Open resident workspace] --> Context[Assemble assessment context]
+    Context --> Import[Hydrate eligible source data]
+    Import --> Select{Select or create assessment detail}
+    Select --> Sections[Load item set and required sections]
+    Sections --> Edit[Enter or review section answers]
+    Edit --> Save[Persist normalized answers and audit changes]
+    Save --> Validate[Evaluate visibility, required fields, and rules]
+    Validate --> Trigger[Calculate care-area and payment-related derivations]
+    Trigger --> Review[Review findings and care-area decisions]
+    Review --> Sign[Sign and lock sections]
+    Sign --> Ready{Readiness checks pass?}
+    Ready -->|No| Edit
+    Ready -->|Yes| Package[Build submission package]
+    Package --> Stub[Simulated gateway and reconciliation path]
