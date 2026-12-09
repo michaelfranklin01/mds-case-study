@@ -18,6 +18,8 @@ HEADINGS={'Shmot':'שמות','Chof Dalet Tevet':'כ״ד טבת','Rosh Chodesh Sh
 def esc(s): return html.escape(str(s or ''),quote=True)
 def is_header(r): return r['Header'].strip()=='1' or r['Type'].lower()=='header'
 def order(r): return Decimal(r['Order'] or '0')
+STAGES={'':0,'Unprocessed':0,'Sourced':1,'Summarized':2,'Validated':3,'Generated':4}
+def stage(r): return STAGES[r['Stage']]
 def read_rows(path):
     with path.open(encoding='utf-8-sig',newline='') as f:
         reader=csv.DictReader(f)
@@ -37,7 +39,7 @@ def read_rows(path):
             if key in keys: raise ValueError('Duplicate key: '+str(key))
             keys.add(key)
             if not re.fullmatch(r'\d{4}(?:\.\d{4})*',r['SubId']): raise ValueError('Invalid SubId: '+str(key))
-            if int(r['Stage'] or '0')>=2 and (not r['English Summary'] or '\n' not in r['Hebrew Summary']): raise ValueError('Incomplete bilingual content: '+r['#'])
+            if stage(r)>=2 and (not r['English Summary'] or '\n' not in r['Hebrew Summary']): raise ValueError('Incomplete bilingual content: '+r['#'])
     for r in rows:
         if r['HosafaId']:
             if (r['HosafaId'],'0000') not in keys: raise ValueError('Missing main row: '+r['HosafaId'])
@@ -47,7 +49,7 @@ def read_rows(path):
 def html_entry(r,level):
     key=(r['HosafaId']+'-'+r['SubId']) if r['HosafaId'] else 'legacy-'+r['#']
     he,sep,hs=r['Hebrew Summary'].partition('\n'); he=he if sep and he else (r['TOC Orig'] or r['Subject']); hs=hs if sep else ''
-    pending=int(r['Stage'] or '0')<2
+    pending=stage(r)<2
     pp=r['Page']+('–'+r['End Page'] if r['End Page'] and r['End Page']!=r['Page'] else '')
     tooltip_en=f'Likkutei Sichos · Vol. {r["Volume"]} · p. {pp}'+(' · existing reference, not yet reviewed' if pending else '')
     tooltip_he=f'לקוטי שיחות · כרך {r["Volume"]} · עמ׳ {pp}'+(' · טרם נבדק' if pending else '')
@@ -58,7 +60,7 @@ def html_entry(r,level):
     return f'<div class="entry" id="{esc(key)}"{orig}><h{level} class="en">{link(r["Subject"],tooltip_en)}{vol("en")}</h{level}><h{level} class="he" lang="{"he" if sep or r["TOC Orig"] else "en"}">{link(he,tooltip_he)}{vol("he")}</h{level}><p class="summary en">{esc(r["English Summary"])}</p><p class="summary he" lang="he">{esc(hs)}</p></div>'
 
 def doc_html(group):
-    main=next((r for r in group if r['SubId']=='0000'),group[0]); complete=all(int(r['Stage'] or '0')>=2 for r in group); group=sorted(group,key=lambda r:r['SubId']) if complete else group
+    main=next((r for r in group if r['SubId']=='0000'),group[0]); complete=all(stage(r)>=2 for r in group); group=sorted(group,key=lambda r:r['SubId']) if complete else group
     vol=main['Volume']; section=main['Heading']; prefix=f'<section class="document" data-volume="{esc(vol)}" data-heading="{esc(section)}" data-heading-he="{esc(HEADINGS.get(section,section))}" data-reviewed="{str(complete).lower()}">'
     body=html_entry(main,3)
     if len(group)>1:
@@ -84,7 +86,7 @@ def generate(rows,page):
     for r in selected:
         if is_header(r):
             flush();chunks.append(start_section(r));last=None;header=r['Heading'];continue
-        if r['Origin']=='Original' and int(r['Stage'] or '0')<2:pending+=1
+        if r['Origin']=='Original' and stage(r)<2:pending+=1
         key=r['HosafaId'] or 'legacy-'+r['#']
         if key!=last:flush();last=key
         group.append(r)
