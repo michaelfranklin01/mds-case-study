@@ -11,7 +11,7 @@ from decimal import Decimal
 from pathlib import Path
 from urllib.parse import urlparse
 
-FIELDS=['#','HTML Page','Order','Heading','Volume','Page','URL PgNum','Header','Subject','URL','HosafaId','SubId','Entry Type','Type','End Page','TOC Orig','English Summary','Hebrew Summary','Origin','Stage','Status']
+FIELDS=['#','HTML Page','Order','Heading','Volume','Page','URL PgNum','Header','Subject','URL','HosafaId','SubId','Entry Type','Type','End Page','TOC Orig','English Summary','Hebrew Summary','Origin','Stage','Status','Run ID','Start Time','End Time','Notes','HTML Commit']
 TITLES={'hosafotshmotall':('Shmot','שמות'),'hosafotvayikraall':('Vayikra','ויקרא'),'hosafotbamidbarall':('Bamidbar','במדבר'),'hosafotdevarimall':('Devarim','דברים')}
 HEADINGS={'Shmot':'שמות','Chof Dalet Tevet':'כ״ד טבת','Rosh Chodesh Shvat':'ראש חודש שבט','Va’eira':'וארא','Bo':'בא','Yud Shvat':'י׳ שבט','Beshalach':'בשלח','Yitro':'יתרו','Mishpatim':'משפטים','Terumah':'תרומה','Tetzaveh':'תצוה','Tisa':'תשא','Vayakhel':'ויקהל','Pekudei':'פקודי','Adar':'אדר','Purim':'פורים','Tu B’shvat':'ט״ו בשבט'}
 
@@ -21,7 +21,7 @@ def order(r): return Decimal(r['Order'] or '0')
 def read_rows(path):
     with path.open(encoding='utf-8-sig',newline='') as f:
         reader=csv.DictReader(f)
-        if reader.fieldnames!=FIELDS: raise ValueError('CSV columns differ from the agreed 21-column schema')
+        if reader.fieldnames!=FIELDS: raise ValueError('CSV columns differ from the agreed 26-column schema')
         rows=list(reader)
     ids=set(); keys=set()
     for r in rows:
