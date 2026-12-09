@@ -1,0 +1,58 @@
+﻿Vol,Parsha,HB Link,Parsha,WikiSicha Link,LSStart,LS Offset,Hosafot Start Page,HB Hosafot Start Page,HS Offset,UseFile,Automation PDF,Automation Offset,Automation Source PDF URL,Automation PDF Pages,Automation Printed From,Automation Printed To,Automation PDF From,Automation PDF To,Automation Mapping Status,Automation Notes,Hosafot TOC Printed Start,Hosafot TOC PDF Start,Hosafot TOC Heading
+1," Bereshit , Shmot , Vayikra ",http://www.hebrewbooks.org/pdfpager.aspx?req=15859&pgnum=1,15859,"Volume 1 - Bereshit, Shmot, Vayikra",1,13,0,,14,Y,,,,,,,,,,,,,
+2," Bamidbar , Devarim ",http://www.hebrewbooks.org/pdfpager.aspx?req=16065&pgnum=1,16065,"Volume 2 - Bamidbar, Devarim",293,274,0,,19,Y,,,,,,7,,,,,,,
+3," Bereshit , Shmot , Vayikra ",http://www.hebrewbooks.org/pdfpager.aspx?req=15851&pgnum=1,15851,"Volume 3 - Bereshit, Shmot, Vayikra",747,736,1016,,11,Y,,,,,,,,,,,,,
+4," Bamidbar , Devarim ",http://www.hebrewbooks.org/pdfpager.aspx?req=15980&pgnum=1,15980,"Volume 4 - Bamidbar, Devarim",1019,998,1247,,21,Y,,,,,,,,,,,,,
+5, Bereshit ,http://www.hebrewbooks.org/pdfpager.aspx?req=14928&pgnum=1,14928,Volume 5 - Bereshit,1,12,279,,13,Y,data/Volumes/chabadpedia/LS_5_chabadpedia.pdf,"13
+14
+12
+13",https://chabadpedia.co.il/images/e/e7/%D7%9C%D7%A7%D7%95%D7%98%D7%99_%D7%A9%D7%99%D7%97%D7%95%D7%AA_%D7%9B%D7%A8%D7%9A_%D7%94%27.pdf,477,"1
+325
+326
+327","324
+325
+326
+462","14
+339
+338
+340","337
+339
+338
+475",Verified,"1-based PDF page = printed page + offset.
+Printed page 325 is PDF page 339. Extract in printed-page order.
+Printed page 326 is PDF page 338. Extract in printed-page order.
+1-based PDF page = printed page + offset.",,,
+6, Shmot ,http://www.hebrewbooks.org/pdfpager.aspx?req=15967&pgnum=1,15967,Volume 6 - Shmot,1,11,243,253,11,Y,,,,,,,,,,,VIII,8,מכתבים
+7, Vayikra ,http://www.hebrewbooks.org/pdfpager.aspx?req=15944&pgnum=1,15944,Volume 7 - Vayikra,1,12,205,,13,Y,,,,,,,,,,,,,
+8, Bamidbar ,http://www.hebrewbooks.org/pdfpager.aspx?req=15949&pgnum=1,15949,Volume 8 - Bamidbar,1,11,209,,12,Y,,,,,,,,,,,,,
+9, Devarim ,http://www.hebrewbooks.org/pdfpager.aspx?req=16027&pgnum=1,16027,Volume 9 - Devarim,1,28,245,,29,Y,,,,,,,,,,,,,
+10, Bereshit ,http://www.hebrewbooks.org/pdfpager.aspx?req=14935&pgnum=1,14935,Volume 10 - Bereshit,1,8,175,,9,Y,,,,,,,,,,,,,
+11, Shmot ,http://www.hebrewbooks.org/pdfpager.aspx?req=15936&pgnum=1,15936,Volume 11 - Shmot,1,8,191,198,8,Y,,,,,,,,,,,,,
+12, Vayikra ,http://www.hebrewbooks.org/pdfpager.aspx?req=15804&pgnum=1,15804,Volume 12 - Vayikra,1,10,141,,11,Y,data/Volumes/chabadpedia/LS_12_chabadpedia.pdf,10,https://chabadpedia.co.il/images/6/61/%D7%9C%D7%A7%D7%95%D7%98%D7%99_%D7%A9%D7%99%D7%97%D7%95%D7%AA_%D7%9B%D7%A8%D7%9A_%D7%99%22%D7%91.pdf,277,1,265,11,275,Verified,1-based PDF page = printed page + offset. Printed 131 is PDF 141.,,,
+13, Bamidbar ,http://www.hebrewbooks.org/pdfpager.aspx?req=15826&pgnum=1,15826,Volume 13 - Bamidbar,1,9,133,,10,Y,,,,,,,,,,,,,
+14, Devarim ,http://www.hebrewbooks.org/pdfpager.aspx?req=15812&pgnum=1,15812,Volume 14 - Devarim,1,12,173,,13,Y,data/Volumes/chabadpedia/LS_14_chabadpedia.pdf,11,https://chabadpedia.co.il/images/d/d5/%D7%9C%D7%A7%D7%95%D7%98%D7%99_%D7%A9%D7%99%D7%97%D7%95%D7%AA_%D7%9B%D7%A8%D7%9A_%D7%99%22%D7%93.pdf,493,1,480,12,491,Verified,1-based PDF page = printed page + offset.,,,
+15, Bereshit ,http://www.hebrewbooks.org/pdfpager.aspx?req=16037&pgnum=1,16037,Volume 15 - Bereshit,1,13,469,,14,Y,,,,,,,,,,,,,
+16, Shmot ,http://www.hebrewbooks.org/pdfpager.aspx?req=16076&pgnum=1,16076,Volume 16 - Shmot,1,15,491,504,13,Y,data/Volumes/chabadpedia/LS_16_chabadpedia.pdf,14,https://chabadpedia.co.il/images/9/93/%D7%9C%D7%A7%D7%95%D7%98%D7%99_%D7%A9%D7%99%D7%97%D7%95%D7%AA_%D7%9B%D7%A8%D7%9A_%D7%98%22%D7%96.pdf,663,1,646,15,660,Verified,1-based PDF page = printed page + offset. Printed 331-332 are PDF 345-346.,,,
+17, Vayikra ,http://www.hebrewbooks.org/pdfpager.aspx?req=16025&pgnum=5,16025,Volume 17 - Vayikra,1,13,421,,14,Y,,,,,,,,,,,,,
+18, Bamidbar ,http://www.hebrewbooks.org/pdfpager.aspx?req=15975&pgnum=1,15975,Volume 18 - Bamidbar,1,9,423,,10,Y,data/Volumes/chabadpedia/LS_18_chabadpedia.pdf,8,https://chabadpedia.co.il/images/0/0d/%D7%9C%D7%A7%D7%95%D7%98%D7%99_%D7%A9%D7%99%D7%97%D7%95%D7%AA_%D7%9B%D7%A8%D7%9A_%D7%99%22%D7%97.pdf,510,1,501,9,509,Verified,1-based PDF page = printed page + offset. Printed 408 is PDF 416.,,,
+19, Devarim ,http://www.hebrewbooks.org/pdfpager.aspx?req=16066&pgnum=1,16066,Volume 19 - Devarim,1,13,435,,14,Y,,,,,,,,,,,,,
+20, Bereshit ,http://www.hebrewbooks.org/pdfpager.aspx?req=16077&pgnum=1,16077,Volume 20 - Bereshit,1,15,255,,16,Y,,,,,,,,,,,,,
+21, Shmot ,http://www.hebrewbooks.org/pdfpager.aspx?req=15998&pgnum=1,15998,Volume 21 - Shmot,1,13,351,360,9,Y,data/Volumes/chabadpedia/LS_21_chabadpedia.pdf,13,https://chabadpedia.co.il/images/d/d9/%D7%9C%D7%A7%D7%95%D7%98%D7%99_%D7%A9%D7%99%D7%97%D7%95%D7%AA_%D7%9B%D7%A8%D7%9A_%D7%9B%22%D7%90.pdf,520,1,505,14,518,Verified,1-based PDF page = printed page + offset. Printed 240-241 are PDF 253-254.,,,
+22, Vayikra ,http://www.hebrewbooks.org/pdfpager.aspx?req=15952&pgnum=1,15952,Volume 22 - Vayikra,1,14,175,,15,Y,,,,,,,,,,,,,
+23, Bamidbar ,http://www.hebrewbooks.org/pdfpager.aspx?req=16034&pgnum=1,16034,Volume 23 - Bamidbar,1,15,239,,16,Y,,,,,,,,,,,,,
+24, Devarim ,http://www.hebrewbooks.org/pdfpager.aspx?req=16045&pgnum=1,16045,Volume 24 - Devarim,1,16,263,,17,Y,,,,,,,,,,,,,
+25, Bereshit ,http://www.hebrewbooks.org/pdfpager.aspx?req=16051&pgnum=1,16051,Volume 25 - Bereshit,1,13,297,,14,Y,data/Volumes/chabadpedia/LS_25_chabadpedia.pdf,11,https://chabadpedia.co.il/images/1/11/%D7%9C%D7%A7%D7%95%D7%98%D7%99_%D7%A9%D7%99%D7%97%D7%95%D7%AA_%D7%9B%D7%A8%D7%9A_%D7%9B%22%D7%94.pdf,650,1,636,12,647,Verified,1-based PDF page = printed page + offset. Printed 346-347 are PDF 357-358.,,,
+26, Shmot ,http://www.hebrewbooks.org/pdfpager.aspx?req=16021&pgnum=1,16021,Volume 26 - Shmot,1,11,399,487,88,Y,,,,,,,,,,,,,
+27, Vayikra ,http://www.hebrewbooks.org/pdfpager.aspx?req=15943&pgnum=1,15943,Volume 27 - Vayikra,1,14,229,,15,Y,,,,,,,,,,,,,
+28, Bamidbar ,http://www.hebrewbooks.org/pdfpager.aspx?req=15916&pgnum=1,15916,Volume 28 - Bamidbar,1,12,233,,13,Y,,,,,,,,,,,,,
+29, Devarim ,http://www.hebrewbooks.org/pdfpager.aspx?req=16024&pgnum=1,16024,Volume 29 - Devarim,1,15,241,,16,Y,,,,,,,,,,,,,
+30, Bereshit ,http://www.hebrewbooks.org/pdfpager.aspx?req=15925&pgnum=1,15925,Volume 30 - Bereshit,1,13,259,,14,Y,,,,,,,,,,,,,
+31, Shmot ,http://www.hebrewbooks.org/pdfpager.aspx?req=15903&pgnum=1,15903,Volume 31 - Shmot,1,12,229,240,11,Y,,,,,,,,,,,,,
+32, Vayikra ,http://www.hebrewbooks.org/pdfpager.aspx?req=15904&pgnum=1,15904,Volume 32 - Vayikra,1,13,183,,14,Y,,,,,,,,,,,,,
+33, Bamidbar ,http://www.hebrewbooks.org/pdfpager.aspx?req=15902&pgnum=1,15902,Volume 33 - Bamidbar,1,12,215,,13,Y,,,,,,,,,,,,,
+34, Devarim ,http://www.hebrewbooks.org/pdfpager.aspx?req=15930&pgnum=1,15930,Volume 34 - Devarim,1,14,227,,15,Y,,,,,,,,,,,,,
+35, Bereshit ,http://www.hebrewbooks.org/pdfpager.aspx?req=15959&pgnum=1,15959,Volume 35 - Bereshit,1,14,231,,15,Y,data/Volumes/chabadpedia/LS_35_chabadpedia.pdf,12,https://chabadpedia.co.il/images/d/d9/%D7%9C%D7%A7%D7%95%D7%98%D7%99_%D7%A9%D7%99%D7%97%D7%95%D7%AA_%D7%9B%D7%A8%D7%9A_%D7%9C%22%D7%94.pdf,466,1,451,13,463,Verified,1-based PDF page = printed page + offset. Printed 222-223 are PDF 234-235.,,,
+36, Shmot ,http://www.hebrewbooks.org/pdfpager.aspx?req=15958&pgnum=1,15958,Volume 36 - Shmot,1,15,217,231,14,Y,,,,,,,,,,,,,
+37, Vayikra ,http://www.hebrewbooks.org/pdfpager.aspx?req=15831&pgnum=1,15831,Volume 37 - Vayikra,1,11,89,,12,Y,,,,,,,,,,,,,
+38,,https://www.hebrewbooks.org/pdfpager.aspx?req=15838&pgnum=1,15838,Volume 38 - Bamidbar,1,11,135,,12,Y,,,,,,,,,,,,,
+39,,https://www.hebrewbooks.org/pdfpager.aspx?req=16005&pgnum=1,16005,Volume 39 - Devarim,1,22,121,,23,Y,,,,,,,,,,,,,
